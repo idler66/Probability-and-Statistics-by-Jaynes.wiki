@@ -8,7 +8,9 @@ The actual science of logic is conversant at present only with things either cer
                                                                       James Clerk Maxwell (1850)
 
   目前，逻辑科学实际上，只精通完全确定的，完全不可能的，或完全可疑的事物，即完全不需要对其推理的事物。
+
   因此，真实的逻辑只有概率的微积分。该微积分是根据，存在于或应该存在于，一个理性的人心中的概率的大小进行的。
+
   评论：“none of which (fortunately) we have to reason on”，是指不需要对这样的事物自身的真或假进行推理。
        “the magnitude of the probability”，如概率密度。
 
@@ -16,4 +18,5 @@ Suppose some dark night a policeman walks down a street, apparently deserted. Su
 
   警察毫不迟疑地断定，从破碎的窗子出来的绅士，是不诚实的。
   问题是，警察是通过什么样的推理过程，得到这一结论的？
+
   我们先看看这类问题的普遍性质。
